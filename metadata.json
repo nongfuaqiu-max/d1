@@ -1,0 +1,6 @@
+{
+  "name": "蛋仔惊魂夜：3秒抉择",
+  "description": "竖屏全屏 Canvas 2D 蛋仔惊魂夜互动影游微剧场，开局 3 秒高能抉择，多分支剧情与 5 种专属结局收集。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
